@@ -1,0 +1,216 @@
+@charset "UTF-8";
+
+html {
+  font-size: 100%;
+}
+body {
+  color: #707070;
+  font-family: sans-serif;
+}
+img {
+  max-width: 100%;
+  vertical-align: bottom;
+}
+li {
+  list-style: none;
+}
+a {
+  color: #707070;
+  text-decoration: none;
+}
+a:hover {
+  opacity: 0.7;
+}
+
+.wrapper {
+  max-width: 1000px;
+  padding: 0 20px;
+  margin: 0 auto;
+}
+
+.section-title {
+  font-weight: normal;
+  margin-bottom: 40px;
+}
+.section-title .en {
+  display: block;
+  font-size: 40px;
+}
+.section-title .ja {
+  display: block;
+  font-size: 14px;
+}
+
+/*-------------------------------------------
+Header
+-------------------------------------------*/
+#header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-top: 35px;
+  padding-bottom: 35px;
+}
+#header .logo {
+  width: 190px;
+  line-height: 0;
+}
+#header .logo a {
+  display: block;
+}
+#header .logo img {
+	display: block;
+	width: 100%;
+	height: auto;
+}
+#header .navi {
+  display: flex;
+  align-items: center;
+}
+#header .navi li {
+  font-size: 14px;
+  margin-left: 40px;
+}
+
+/*-------------------------------------------
+Mainvisual
+-------------------------------------------*/
+.mainvisual {
+  margin-bottom: 80px;
+}
+
+/*-------------------------------------------
+Introduction
+-------------------------------------------*/
+.introduction {
+  margin-bottom: 80px;
+  text-align: center;
+}
+.introduction .catchphrase {
+  font-size: 18px;
+  font-weight: bold;
+  margin-bottom: 40px;
+}
+.introduction .text {
+  font-size: 14px;
+}
+
+/*-------------------------------------------
+Information
+-------------------------------------------*/
+#information {
+  display: flex;
+  align-items: center;
+  margin-bottom: 120px;
+}
+#information .img {
+  width: 50%;
+}
+#information .detail {
+  width: 50%;
+  padding-left: 80px;
+}
+#information .detail p {
+  font-size: 14px;
+  line-height: 2;
+}
+
+/*-------------------------------------------
+attractions
+-------------------------------------------*/
+#attractions {
+  margin-bottom: 120px;
+}
+#attractions .attractions-list {
+  display: flex;
+  flex-wrap: wrap;
+}
+#attractions .attractions-list li {
+  width: 32%;
+  margin: 0 2% 2% 0;
+}
+#attractions .attractions-list li:nth-child(3n) {
+  margin-right: 0;
+}
+
+/*-------------------------------------------
+Footer
+-------------------------------------------*/
+#footer {
+  font-size: 12px;
+  padding-bottom: 20px;
+  text-align: center;
+}
+
+/*-------------------------------------------
+スマートフォン
+-------------------------------------------*/
+@media screen and (max-width: 767px) {
+  .section-title {
+    margin-bottom: 25px;
+  }
+  .section-title .en {
+    font-size: 32px;
+  }
+
+  /*-------------------------------------------
+  Header
+  -------------------------------------------*/
+  #header {
+    padding-top: 25px;
+    padding-bottom: 25px;
+  }
+  #header .logo {
+    max-width: 120px;
+  }
+
+  /*-------------------------------------------
+  Mainvisual
+  -------------------------------------------*/
+  .waseda-sky {
+    margin-bottom: 50px;
+  }
+
+  /*-------------------------------------------
+  Introduction
+  -------------------------------------------*/
+  .introduction {
+    margin-bottom: 50px;
+  }
+  .introduction .catchphrase {
+    font-size: 16px;
+  }
+  .introduction .text {
+    text-align: left;
+  }
+
+  /*-------------------------------------------
+  Information
+  -------------------------------------------*/
+  #information {
+    flex-direction: column-reverse;
+    margin-bottom: 60px;
+  }
+  #information .img {
+    width: 100%;
+  }
+  #information .detail {
+    width: 100%;
+    padding-left: 0;
+    margin-bottom: 20px;
+  }
+
+  /*-------------------------------------------
+  attractions
+  -------------------------------------------*/
+  #attractions {
+    margin-bottom: 60px;
+  }
+  #attractions .attractions-list {
+    flex-direction: column;
+  }
+  #attractions .attractions-list li {
+    width: 100%;
+    margin: 0 0 20px;
+  }
+}
